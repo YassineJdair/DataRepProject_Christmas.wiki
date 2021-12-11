@@ -1,2 +1,2 @@
 
-![sdsd](https://github.com/YassineJdair/DataRepProject_Christmas/blob/main/src/images/UpdatedHomePage.png)
+![this is my home page it includes a play pause function, it also has a now plying son a login/register function but only the register function is fully complete](https://github.com/YassineJdair/DataRepProject_Christmas/blob/main/src/images/UpdatedHomePage.png)
