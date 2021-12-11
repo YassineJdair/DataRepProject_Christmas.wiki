@@ -1,1 +1,1 @@
-https://github.com/YassineJdair/DataRepProject_Christmas/blob/main/src/images/updatedControlspage.png
+![](https://github.com/YassineJdair/DataRepProject_Christmas/blob/main/src/images/updatedControlspage.png)
